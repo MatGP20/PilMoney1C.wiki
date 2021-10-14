@@ -1,7 +1,7 @@
 # PPP Sprint 1!(Dentro está la retrospective)
 https://docs.google.com/presentation/d/1ZyK3WZNhj2B1hU7W-iqG0JfK3O23fYuAl7gwZa5hiZ8/edit?usp=sharing 
 
-# PPP Sprint 2!
+# PPP Sprint 2! (Dentro está el DER)
 https://docs.google.com/presentation/d/1qzb9JyMLbHrzjUbFgLivyq2Npe1I6ih-lli4hhcYYRc/edit?usp=sharing
 
 # PPP Sprint 3!
